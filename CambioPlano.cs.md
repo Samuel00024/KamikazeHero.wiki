@@ -3,10 +3,10 @@ CambioPlano.cs
 Realiza una translación desde el punto de origen <posActual> a un punto final <posFinal> con una <velocidad>
 
 ### Entradas de variables:
-<posActual>: Transform _**del objeto que hace la traslación**_. Es decir: si es el jugador el que hace el movimiento, se le pasa al jugador.
-<posFinal>: Transform del punto final. Normalmente será un Empty en la posición final
-<velocidad>: Velocidad a la que realiza el giro
-<finalizador>: **Obsoleto** en false no se activa la traslación
+`posActual`: Transform _**del objeto que hace la traslación**_. Es decir: si es el jugador el que hace el movimiento, se le pasa al jugador.
+`posFinal`: Transform del punto final. Normalmente será un Empty en la posición final
+`velocidad`: Velocidad a la que realiza el giro
+`finalizador`: **Obsoleto** en false no se activa la traslación
 
 
 codigo:
@@ -38,7 +38,8 @@ codigo:
 
 ***
 ## A mejorar:
-1. Quitar el uso de <finalizador>
+1. Quitar el uso de `finalizador`
+2. Nombre más representativo para `posActual`
 
 ### Actualmente usado en:
--
+- nivelPrueba
