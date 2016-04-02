@@ -9,9 +9,8 @@ No hay mucho que decir de esta carpeta:
 _Notese que los scrips que se usan de forma puntual empiezan con letra minuscula_
 * [[AtaqueArma.cs]]  _Componente de un arma_
 * [[CamController.cs]] _Control del "rail" de la camara en el menu_
-* [[empezarNivel.cs]] _Scrip de Menú que arranca el nivel de pruebas_
 * [[PlayerController.cs]] _Controlador del jugador_
 * [[puntoParada.cs]] _Un punto que hace para al jugador_ / _Puede ser reutilizado más a delante_ 
 
 ## Scrips desechados:
-Ninguno
+* [[empezarNivel.cs]] _Scrip de Menú que arranca el nivel de pruebas_
