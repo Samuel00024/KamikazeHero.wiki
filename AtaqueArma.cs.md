@@ -18,7 +18,7 @@ codigo:
     }
 
 No tiene entrada de parametros
-**
+***
 ## A mejorar:
 1. Hacer que no use el tag <Player> si no que identifique a su dueño
 
