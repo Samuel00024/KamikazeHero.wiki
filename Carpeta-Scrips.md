@@ -18,11 +18,11 @@ _En este documento se definen los scripts usados actualmente en Kamikaze Hero pa
 ### KamiController
 	Versión actualizada de PlayerController para el personaje Kami.
 ### PlayerAttack (deprecated)
-Script para definir el ataque del jugador. No está siendo usado ahora mismo. En su lugar, se usa un método definido (de forma idéntica) en PlayerController
+	Script para definir el ataque del jugador. No está siendo usado ahora mismo. En su lugar, se usa un método definido (de forma idéntica) en PlayerController
 ### PlayerController (deprecated)
 	Mirar el script KamiController
 	Permite controlar físicas como velocidad del jugador, altura de salto y afección por la gravedad desde la API mediante variables públicas. 
-En Start () se definen los componentes de animación y la caja de colisiones del arma del personaje.
+	En Start () se definen los componentes de animación y la caja de colisiones del arma del personaje.
 En Update() se comprueba que el personaje esté sobre el suelo para poder realizar un salto cuando se pulse el botón establecido para ello (cualquier parte de la pantalla).  Al final del update () se comprueban los estados en los que se encuentra el personaje (atacando, saltando) para reproducir la animación correspondiente y actualizar dichos estados, además de efectuar el movimiento del personaje en función de su velocidad, etc.  
 ### PlayerHealth
 	Versión mejorada del script Health para controlar la vida del jugador. Para algunos aspectos, la simplicidad de Health era oportuna (controlar la vida de los enemigos pequeños y restarles vida al ser golpeados), pero en el caso del jugador es más complejo, ya que el movimiento debe ser detenido al morir el personaje, quise cambiar la interfaz para dar un flashazo rojo que muestra al jugador que está recibiendo daño, y reproducir un sonido de queja para advertir mediante audio de que se está recibiendo daño también de este modo. Obviamente no podemos dar flashazos en pantalla por cada enemigo que ataquemos, y llenar un script de comprobaciones de flags es sucio e ineficiente, por eso la existencia de esta evolución del script exclusiva para el jugador. 
