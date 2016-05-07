@@ -5,6 +5,8 @@ Actualizada entrada de [[Carpeta-Scrips]] 07/05/2016 - José Ortega Valiente
 
 Añadida descripción general de juego      07/05/2016 - José Ortega Valiente
 
+Añadida entrada de [[Banda Sonora Original]] 07/05/2016 - José Ortega Valiente
+
 
 ### ¿Qué es KamiKaze Hero?
 Kamikaze Hero lleva a la práctica un juego de plataformas con movimientos a izquierda y derecha en falso 2D, en el cual el movimiento del jugador está limitado. El avance es automático mientras que el resto de acciones que ofrece el juego dependen del jugador.
